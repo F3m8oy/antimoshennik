@@ -1,0 +1,39 @@
+{
+  "name": "antimoshennik",
+  "version": "1.0.0",
+  "description": "Учебная платформа АнтиМошенник",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "portable": "node scripts/portable.mjs",
+    "check": "node scripts/check.mjs",
+    "verify": "npm run build && npm run portable"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@dicebear/adventurer": "^9.4.3",
+    "@dicebear/core": "9.4.3",
+    "@fontsource-variable/onest": "^6.0.1",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "zustand": "^5.1.1"
+  },
+  "devDependencies": {
+    "@playwright/cli": "^0.1.27",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "playwright": "^1.67.0-alpha-2026-12-17",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "private": true
+}
